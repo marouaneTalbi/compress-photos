@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx vite:*)",
+      "Bash(node -e \"const p = require\\('./node_modules/@tailwindcss/vite/package.json'\\); console.log\\('@tailwindcss/vite:', p.version\\)\")",
+      "Bash(node -e \"const p = require\\('./node_modules/tailwindcss/package.json'\\); console.log\\('tailwindcss:', p.version\\)\")",
+      "Bash(grep -o \"bg-\\\\[#0c1222\\\\]\\\\|text-orange-400\\\\|rounded-2xl\\\\|from-orange-500\" dist/assets/index-*.css)",
+      "Bash(grep -o \"bg-\\\\[#0c1222\\\\]\\\\|grid-cols-2\\\\|font-extrabold\\\\|text-emerald-400\" dist/assets/index-*.css)",
+      "Bash(grep \"0c1222\\\\|1e293b\" dist/assets/index-*.css)",
+      "Bash(curl -s http://localhost:5173)",
+      "Bash(npm list:*)",
+      "Bash(cat /c/Users/Amine/Desktop/compress-photos/dist/assets/*.css)",
+      "Bash(npm uninstall:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tailwindcss:*)"
+    ]
+  }
+}

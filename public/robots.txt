@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://compress-photos.com/sitemap.xml
