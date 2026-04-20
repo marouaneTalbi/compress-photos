@@ -10,6 +10,9 @@ import ActionButtons from './components/ActionButtons.jsx';
 import Results from './components/Results.jsx';
 import SeoContent from './components/SeoContent.jsx';
 import FaqSection from './components/FaqSection.jsx';
+import GuideSection from './components/GuideSection.jsx';
+import OtherTools from './components/OtherTools.jsx';
+import AboutSection from './components/AboutSection.jsx';
 import Footer from './components/Footer.jsx';
 import { useImages } from './hooks/useImages.js';
 import { useLang } from './hooks/useLang.js';
@@ -97,6 +100,9 @@ export default function App() {
 
       <SeoContent lang={lang} />
       <FaqSection lang={lang} />
+      <GuideSection lang={lang} />
+      <OtherTools lang={lang} />
+      <AboutSection lang={lang} />
       <Footer t={t} />
     </div>
   );
