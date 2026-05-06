@@ -12,7 +12,9 @@
       "Bash(cat /c/Users/Amine/Desktop/compress-photos/dist/assets/*.css)",
       "Bash(npm uninstall:*)",
       "Bash(npm install:*)",
-      "Bash(npx tailwindcss:*)"
+      "Bash(npx tailwindcss:*)",
+      "Bash(vercel whoami *)",
+      "Bash(vercel --prod)"
     ]
   }
 }
